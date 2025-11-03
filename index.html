@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Mini Instagram Clone</title>
+
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <div class="logo">IG</div>
+        <div>
+          <h1>MiniGram</h1>
+          <div class="sub">Upload photos · Like · Comment</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div id="userArea"></div>
+        <button class="btn ghost" id="loginBtn">Log in</button>
+      </div>
+    </header>
+
+    <main class="feed">
+      <section class="compose" id="composeSection">
+        <div class="avatar" id="composeAvatar">U</div>
+        <div class="compose-body">
+          <textarea id="captionInput" placeholder="Share something... (max 2200 chars)" maxlength="2200"></textarea>
+          <div class="compose-controls">
+            <label class="btn ghost" style="display:inline-flex;align-items:center;gap:8px;cursor:pointer">
+              <input type="file" id="imageInput" accept="image/*" style="display:none">
+              Upload Image
+            </label>
+            <div style="flex:1"></div>
+            <button class="btn" id="postBtn">Post</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="posts"></div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="card">
+        <div class="profile">
+          <div class="avatar" id="sideAvatar">G</div>
+          <div>
+            <div class="name" id="sideName">Guest</div>
+            <div class="small" id="sideSub">Not logged in</div>
+          </div>
+        </div>
+        <div class="suggestions">
+          <div style="margin-top:12px;font-weight:700">Suggestions for you</div>
+          <div class="suggestion"><div class="avatar" style="width:38px;height:38px;border-radius:10px">AB</div><div class="s-name">alex_branch</div><div style="flex:1"></div><button class="btn ghost">Follow</button></div>
+          <div class="suggestion"><div class="avatar" style="width:38px;height:38px;border-radius:10px">RL</div><div class="s-name">raini.life</div><div style="flex:1"></div><button class="btn ghost">Follow</button></div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="loginModal" style="display:none" class="modal-backdrop">
+      <div class="modal">
+        <h2>Log in</h2>
+        <div class="field"><label class="small">Username</label><input id="loginUsername" placeholder="Your display name"></div>
+        <div class="field"><label class="small">Avatar color (hex) — optional</label><input id="loginColor" placeholder="#7c3aed"></div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px">
+          <button class="btn ghost" id="closeLogin">Cancel</button>
+          <button class="btn" id="doLogin">Login</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>Made with ❤️ — Mini Instagram Clone (client-only demo)</footer>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
